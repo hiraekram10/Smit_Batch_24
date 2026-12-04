@@ -1,0 +1,15 @@
+:root{
+    --background-blue:#00173D;
+}
+
+.my{
+    background-color: green;
+}
+.red{
+    background:red;
+}
+
+.mytheme{
+    background-color:var(--background-blue);
+    color: wheat;
+}
