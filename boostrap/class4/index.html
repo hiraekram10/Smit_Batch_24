@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class=" container-fluid border-bottom">
+
+        <nav class="navbar   md:navbar-expand bg-body">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Link</a>
+                            </li>
+                            <li class="nav-item">
+                                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                    Menu
+                                </button>
+                                <div class="menu">
+                                    <a class="menu-item" href="#">Action</a>
+                                    <a class="menu-item" href="#">Another action</a>
+                                    <hr class="menu-divider">
+                                    <a class="menu-item" href="#">Something else here</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                            </li>
+                        </ul>
+                        <form class="hstack justify-content-start lg:justify-content-end   gap-2">
+                            <input class="form-control w-25 " type="search" placeholder="Search" aria-label="Search" />
+
+                            <button class=" btn-icon " type="submit">
+
+                                <img class="img-fluid" src="./images/Vector.png" alt="">
+
+                            </button>
+                            <button class=" btn-icon " type="submit">
+
+                                <img class="img-fluid" src="./images/Cart1withbuy.png" alt="">
+
+
+                            </button>
+                        </form>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+
+    </div>
+    <div class="container  row  ">
+        <div class="col-12 border-end d-none md:d-flex  md:col-3">
+            <div class="bg-body mt-2">
+                <a class="menu-item" href="#">Menu item 1</a>
+                <a class="menu-item" href="#">Menu item 2</a>
+                <a class="menu-item" href="#">Menu item 3</a>
+                <a class="menu-item" href="#">Menu item 2</a>
+                <a class="menu-item" href="#">Menu item 3</a>
+            </div>
+        </div>
+        <div class="col-12  md:col-9">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
+                <div class="carousel-inner rounded-5 ">
+                    <div class="carousel-item active">
+                        <div class="d-flex  bg-black p-9 bg-1 rounded-5" style="min-height: 320px;">
+                            <div class="d-flex flex-column justify-content-center">
+                                <h3 class="myText fs-sm md:fs-2xl ">Build anything</h3>
+                                <p class="myText fs-sm md:fs-lg mb-3">Compose slides from your own markup—text, buttons,
+                                    cards, or
+                                    media.</p>
+                                <div><a class="btn-solid theme-primary" href="#">Get started</a></div>
+                            </div>
+                            <div>
+                                <img class="img-fluid" src="./images/hero_endframe__cvklg0xk3w6e_large 2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item active ">
+                        <div class="d-flex  bg-black p-9 bg-1 rounded-5" style="min-height: 320px;">
+                            <div class="d-flex flex-column justify-content-center">
+                                <h3 class="myText">Build anything</h3>
+                                <p class="myText mb-3">Compose slides from your own markup—text, buttons, cards, or
+                                    media.</p>
+                                <div><a class="btn-solid theme-primary" href="#">Get started</a></div>
+                            </div>
+                            <div>
+                                <img class="img-fluid" src="./images/hero_endframe__cvklg0xk3w6e_large 2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item active">
+                        <div class="d-flex  bg-black p-9 bg-1 rounded-5" style="min-height: 320px;">
+                            <div class="d-flex flex-column justify-content-center">
+                                <h3 class="myText">Build anything</h3>
+                                <p class="myText mb-3">Compose slides from your own markup—text, buttons, cards, or
+                                    media.</p>
+                                <div><a class="btn-solid theme-primary" href="#">Get started</a></div>
+                            </div>
+                            <div>
+                                <img class="img-fluid" src="./images/hero_endframe__cvklg0xk3w6e_large 2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="carousel-overlay-controls">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container mt-10 pt-3">
+        <div class="card border-0 ">
+            <div class="card-header bg-body border-0">
+                Today
+            </div>
+            <div class="card-body d-flex flex-row justify-content-between  ">
+                <div>
+                    <h4 class="card-title">Special title treatment</h4>
+                    <p class="card-text"></p>
+                    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-next" aria-hidden="true">→</span>
+        <span class="visually-hidden"></span>
+      </button>
+    </div>
+  </div>
+                </div>
+            </div>
+        </div>
+        <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+  
+  <div class="carousel-inner">
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center  active"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2 d-none md:d-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit.pra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2 d-none md:d-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit.pra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2 d-none md:d-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit.pra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit.pra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. ra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2 d-none md:d-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit. ra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+    <div class="carousel-item bg-secondary d-flex flex-column justify-content-center align-items-center"><img src="./images/ak-900-01-500x500 1.png" class="d-block w-50 rounded-5" alt="...">
+    <p class="px-2 d-none md:d-block">Lorem ipsum dolor sit amet, consectetur adipisicing elit.pra</p>
+<p class="fs-sm fg-info text-start "> Price 23.5$</p>
+<button class="bg-primary btn">Add to cart</button>
+</div>
+  </div>
+</div>
+    </div>
+
+
+    <script src="bootstrap-6.0.0-alpha.2-dist/js/bootstrap.js"></script>
+
+
+</body>
+
+</html>
