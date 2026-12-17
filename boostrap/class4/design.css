@@ -1,0 +1,32 @@
+
+
+.main{
+height:600px;
+border: 1px solid grey;
+display: grid;
+grid-template-columns: 200px 1fr;
+grid-template-rows: 100px 300px 100px;
+grid-template-areas:
+  "header header" 
+  "sidebox content"
+   "footer footer" ;
+}
+
+.header{
+    grid-area: 'header';
+    background-color: blueviolet;
+}
+.sidebox{
+    grid-area: 'sidebox';
+    background-color: rgb(54, 44, 242);
+}
+.content{
+    grid-area: 'content';
+    background-color: rgb(226, 153, 43);
+}
+
+
+.footer{
+    grid-area: 'footer';
+    background-color: rgb(238, 96, 25);
+}
